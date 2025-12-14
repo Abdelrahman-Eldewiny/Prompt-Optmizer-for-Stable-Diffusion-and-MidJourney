@@ -7,7 +7,7 @@
 
 **Team Members:**
 1. Mohammed Saieed Abdelnaby
-2. Abdelrahman Mamduh Eldwiny
+2. Abdelrahman Mamdouh Eldewiny
 3. Gehad Abdallah Mohammed
 5. Ayat Abdelnaby Mohammed Hussain
 6. Mohammed Saeed Fath-elbab
